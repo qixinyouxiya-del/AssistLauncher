@@ -1,0 +1,22 @@
+# Gradle & build outputs
+.gradle/
+build/
+app/build/
+captures/
+.cxx/
+
+# Local environment & private signing secrets (never commit!)
+local.properties
+signing.properties
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+*.apk
+*.aab
+
+# IDE files
+.idea/
+*.iml
+.DS_Store

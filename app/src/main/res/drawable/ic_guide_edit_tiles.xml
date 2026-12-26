@@ -1,0 +1,49 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="180dp"
+    android:height="112dp"
+    android:viewportWidth="180"
+    android:viewportHeight="112">
+    <!-- Control center sheet -->
+    <path
+        android:fillColor="@color/md_theme_surfaceVariant"
+        android:strokeColor="@color/md_theme_outline"
+        android:strokeWidth="2"
+        android:pathData="M34,8 H146 A12,12 0 0,1 158,20 V94 A12,12 0 0,1 146,106 H34 A12,12 0 0,1 22,94 V20 A12,12 0 0,1 34,8 Z" />
+    <!-- Top bar + highlighted edit pencil circle -->
+    <path
+        android:fillColor="@color/md_theme_outline"
+        android:pathData="M36,20 H74 V26 H36 Z" />
+    <path
+        android:fillColor="@color/md_theme_primary"
+        android:pathData="M136,12 A13,13 0 1,1 135.99,12 Z" />
+    <!-- Pencil icon inside highlight -->
+    <path
+        android:fillColor="@color/md_theme_onPrimary"
+        android:pathData="M131,27 L131,30 L134,30 L141.5,22.5 L138.5,19.5 Z M143.2,20.8 C143.5,20.5 143.5,20 143.2,19.7 L141.3,17.8 C141,17.5 140.5,17.5 140.2,17.8 L139.2,18.8 L142.2,21.8 Z" />
+    <!-- Tile grid placeholders -->
+    <path
+        android:fillColor="@color/md_theme_surface"
+        android:strokeColor="@color/md_theme_outline"
+        android:strokeWidth="1.2"
+        android:pathData="M36,42 H66 A6,6 0 0,1 72,48 V60 A6,6 0 0,1 66,66 H36 A6,6 0 0,1 30,60 V48 A6,6 0 0,1 36,42 Z" />
+    <path
+        android:fillColor="@color/md_theme_surface"
+        android:strokeColor="@color/md_theme_outline"
+        android:strokeWidth="1.2"
+        android:pathData="M82,42 H112 A6,6 0 0,1 118,48 V60 A6,6 0 0,1 112,66 H82 A6,6 0 0,1 76,60 V48 A6,6 0 0,1 82,42 Z" />
+    <path
+        android:fillColor="@color/md_theme_surface"
+        android:strokeColor="@color/md_theme_outline"
+        android:strokeWidth="1.2"
+        android:pathData="M128,42 H144 A6,6 0 0,1 150,48 V60 A6,6 0 0,1 144,66 H128 A6,6 0 0,1 122,60 V48 A6,6 0 0,1 128,42 Z" />
+    <path
+        android:fillColor="@color/md_theme_surface"
+        android:strokeColor="@color/md_theme_outline"
+        android:strokeWidth="1.2"
+        android:pathData="M36,74 H88 A6,6 0 0,1 94,80 V92 A6,6 0 0,1 88,98 H36 A6,6 0 0,1 30,92 V80 A6,6 0 0,1 36,74 Z" />
+    <path
+        android:fillColor="@color/md_theme_surface"
+        android:strokeColor="@color/md_theme_outline"
+        android:strokeWidth="1.2"
+        android:pathData="M104,74 H144 A6,6 0 0,1 150,80 V92 A6,6 0 0,1 144,98 H104 A6,6 0 0,1 98,92 V80 A6,6 0 0,1 104,74 Z" />
+</vector>

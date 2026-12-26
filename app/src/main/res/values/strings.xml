@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">Assist Launcher</string>
+    <string name="app_subtitle">让你的 AI 助理触手可及</string>
+    <string name="home_footer">无需 Root · 无需 Shizuku · 无广告</string>
+
+    <string name="shortcut_wake_short">唤醒助理</string>
+    <string name="shortcut_wake_long">唤醒当前默认数字助理</string>
+    <string name="shortcut_settings_short">助理设置</string>
+    <string name="shortcut_settings_long">更换默认数字助理</string>
+    <string name="shortcut_help_short">使用帮助</string>
+    <string name="shortcut_help_long">使用帮助与故障排查</string>
+
+    <string name="tile_label">默认数字助理</string>
+    <string name="tile_wake_label">唤醒助理</string>
+
+    <string name="title_onboarding">新手引导</string>
+    <string name="title_tile_guide">如何添加控制中心磁贴？</string>
+    <string name="title_troubleshoot">数字助理没有弹出？</string>
+    <string name="title_settings">设置</string>
+    <string name="title_advanced_debug">高级设置与调试</string>
+
+    <string name="wake_failed_user_tip">暂时无法唤醒数字助理，请检查默认助理设置。</string>
+    <string name="hero_wake_cta">立即唤醒</string>
+    <string name="hero_cta">强制打开「更换默认数字助理」设置</string>
+    <string name="home_wake_hint">没有弹出？试试将默认助理设为“无”后再切回来。</string>
+
+    <string name="tab_wake_test">测试唤醒</string>
+    <string name="tab_entries">隐藏入口探测</string>
+    <string name="tab_assistants">已安装助理</string>
+    <string name="tab_scanner">深扫隐藏页</string>
+    <string name="action_refresh">刷新状态</string>
+    <string name="action_copy_adb">复制 ADB</string>
+    <string name="action_launch">尝试打开</string>
+    <string name="action_test_wake">独立测试</string>
+    <string name="action_select_for_tile">设为默认唤醒方案</string>
+    <string name="action_selected_for_tile">当前全局方案</string>
+    <string name="empty_assistants">未检测到支持数字助理协议的应用。请先安装支持系统数字助理的应用。</string>
+    <string name="empty_scanner">暂未扫描到额外隐藏 Activity，请下拉刷新或使用上方“隐藏入口探测”。</string>
+</resources>

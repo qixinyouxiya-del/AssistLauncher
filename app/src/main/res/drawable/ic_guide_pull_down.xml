@@ -1,0 +1,35 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="180dp"
+    android:height="112dp"
+    android:viewportWidth="180"
+    android:viewportHeight="112">
+    <!-- Phone body -->
+    <path
+        android:fillColor="@color/md_theme_surfaceVariant"
+        android:strokeColor="@color/md_theme_outline"
+        android:strokeWidth="2"
+        android:pathData="M56,10 H124 A12,12 0 0,1 136,22 V98 A10,10 0 0,1 126,108 H54 A10,10 0 0,1 44,98 V22 A12,12 0 0,1 56,10 Z" />
+    <!-- Status bar top strip -->
+    <path
+        android:fillColor="@color/md_theme_outline"
+        android:pathData="M54,18 H78 V22 H54 Z M106,18 H126 V22 H106 Z" />
+    <!-- Highlighted pull-down zone at top-right -->
+    <path
+        android:fillColor="@color/md_theme_primaryContainer"
+        android:pathData="M98,14 H130 A6,6 0 0,1 136,20 V34 H98 Z" />
+    <!-- Downward swipe arrow -->
+    <path
+        android:strokeColor="@color/md_theme_primary"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M114,22 V66 M103,55 L114,67 L125,55" />
+    <!-- Touch circle at start -->
+    <path
+        android:fillColor="@color/md_theme_primary"
+        android:pathData="M114,17 A5,5 0 1,1 113.99,17 Z" />
+    <!-- App placeholder lines below -->
+    <path
+        android:fillColor="@color/md_theme_outline"
+        android:pathData="M54,76 H102 V82 H54 Z M54,88 H88 V94 H54 Z" />
+</vector>

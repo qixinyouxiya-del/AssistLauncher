@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="shortcut_wake_assistant"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_wake"
+        android:shortcutShortLabel="@string/shortcut_wake_short"
+        android:shortcutLongLabel="@string/shortcut_wake_long">
+        <intent
+            android:action="com.assistant.opener.ACTION_WAKE_ASSISTANT"
+            android:targetPackage="com.assistant.opener"
+            android:targetClass="com.assistant.opener.WakeAssistantActivity" />
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="shortcut_open_settings"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_settings"
+        android:shortcutShortLabel="@string/shortcut_settings_short"
+        android:shortcutLongLabel="@string/shortcut_settings_long">
+        <intent
+            android:action="com.assistant.opener.ACTION_DIRECT_LAUNCH"
+            android:targetPackage="com.assistant.opener"
+            android:targetClass="com.assistant.opener.DirectLaunchActivity" />
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="shortcut_usage_help"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_help"
+        android:shortcutShortLabel="@string/shortcut_help_short"
+        android:shortcutLongLabel="@string/shortcut_help_long">
+        <intent
+            android:action="com.assistant.opener.ACTION_OPEN_HELP"
+            android:targetPackage="com.assistant.opener"
+            android:targetClass="com.assistant.opener.TroubleshootActivity" />
+    </shortcut>
+</shortcuts>
